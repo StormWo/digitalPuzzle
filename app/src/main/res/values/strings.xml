@@ -2,7 +2,7 @@
     <string name="app_name">数字华容道</string>
     <string name="win">完成目标！</string>
     <string name="refresh">刷新</string>
-    <string name="bishe">毕设作品</string>
+    <string name="bishe">本科毕设作品</string>
     <string name="help">帮助</string>
     <string name="back">返回</string>
     <string name="help_method">如果遇到不会解决的图形，不妨试试下图中的办法，当某一行左边的两个或三个已经对齐后，第一排向下滑动一位，让后面的紧随其后。</string>
