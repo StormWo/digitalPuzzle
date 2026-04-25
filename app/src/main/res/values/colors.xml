@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#3F51B5</color>
+    <color name="colorPrimaryDark">#303F9F</color>
+    <color name="colorAccent">#FF4081</color>
+    <color name="puzzle">#D6974A</color>
+    <color name="puzzle_edge">#B98647</color>
+<!--    <color name="puzzle_edge">#7D2882</color>-->
+
+
+    <color name="newGameGround">#3d2963</color>
+    <color name="backGround">#CFCACE</color>
+    <color name="newGame">#412667b5</color>
+    <color name="black">#ff000000</color>
+    <color name="red_light">#fff44336</color>
+
+    <color name="white_light">#ffffff</color>
+    <color name="board">#3A3839</color>
+    
+    <color name="menu">#929292</color>
+<!--    <color name="menu">#7C2983</color>-->
+    <color name="menu_edge">#3B393A</color>
+</resources>

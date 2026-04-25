@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">数字华容道</string>
+    <string name="win">完成目标！</string>
+    <string name="refresh">刷新</string>
+    <string name="bishe">毕设作品</string>
+    <string name="help">帮助</string>
+    <string name="back">返回</string>
+    <string name="help_method">如果遇到不会解决的图形，不妨试试下图中的办法，当某一行左边的两个或三个已经对齐后，第一排向下滑动一位，让后面的紧随其后。</string>
+    <string name="three">3×3</string>
+    <string name="four">4×4</string>
+    <string name="five">5×5</string>
+    <string name="six">玩法</string>
+    <string name="play_method">
+          数字华容道有三乘三、四乘四、五乘五三个难度。三乘三就是一共9个格子，需要移动1到8八个数字；四乘四就是一共16个格子，需要移动1到15十五个数字；五乘五就是一共25个格子，需要移动1到24二十四个数字。\n
+          数字完全打乱后，每次移动一个数字，最后将所有数字按顺序复原。
+    </string>
+
+
+</resources>

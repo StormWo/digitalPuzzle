@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <drawable name="custom_single_puzzle">
+        <shape xmlns:android="http://schemas.android.com/apk/res/android">
+            <solid android:color="@color/puzzle" />
+            <stroke
+                android:width="10dp"
+                android:color="@color/puzzle_edge" />
+        </shape>
+    </drawable>
+
+    <declare-styleable name="CustomButtonTileStyle">
+        <attr name="android:layout_width">100dp</attr>
+        <attr name="android:layout_height">100dp</attr>/>
+        <attr name="android:layout_gravity">top</attr>
+        <attr name="android:background">@drawable/single_puzzle</attr>
+        <attr name="android:text">@string/refresh</attr>
+        <attr name="android:textColor">@color/white_light</attr>
+        <attr name="android:textSize">30sp</attr>
+        <attr name="android:textStyle">bold</attr>
+        <attr name="android:typeface">monospace</attr>
+    </declare-styleable>
+</resources>
